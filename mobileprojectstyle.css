@@ -1,0 +1,142 @@
+@media(max-width:450px){
+    header{
+    height: 150px;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px 40px;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+
+header nav{
+    width: 100%;
+  justify-content: center;
+    gap: 10px;
+}
+
+header nav a{
+    font-size: 12px;
+}
+main{
+    width: 100%;
+    min-height: calc(100vh - 190px);
+
+}
+
+.banner{
+    width: 100%;
+    min-height: 1000px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+
+
+.banner span{
+   
+   flex-direction: column;
+   
+}
+
+.banner span img{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 80vw;
+}
+
+.banner div{
+   width: 90%;
+}
+
+
+
+.banner div p{
+    width: 90%;
+   
+}
+
+.kalu{
+      width: 100%;
+    min-height: 1000px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+
+.kalu span{
+    flex-direction: column;
+}
+
+.kalu span img{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ width: 80vw;
+
+
+}
+
+.kalu div{
+    width: 90%;
+}
+
+
+
+.kalu div p{
+    width: 90%;
+}
+
+.Emmanuel{
+     width: 100%;
+    min-height: 1000px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+
+
+.Emmanuel span{
+    flex-direction: column;
+    gap: 20px;
+}
+.Emmanuel span img{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+     width: 80vw;
+
+}
+
+.Emmanuel div{
+  width: 90%;
+}
+
+
+
+.Emmanuel div p{
+     width: 90%;
+}
+
+footer{
+   margin-top: 40px;
+}
+
+footer p{
+    font-size: 10px;
+    
+}
+}
